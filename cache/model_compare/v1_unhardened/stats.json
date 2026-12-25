@@ -1,0 +1,62 @@
+{
+  "deepseek.v3.2": {
+    "calls": 22,
+    "in_tok": 43390,
+    "out_tok": 15247,
+    "cost": 0.055108750000000005,
+    "latency_s": 255.84893799980637,
+    "failed_attempts": 0,
+    "fallback_msgs": 0,
+    "overrides": 0
+  },
+  "qwen.qwen3-235b-a22b-2507": {
+    "calls": 22,
+    "in_tok": 43935,
+    "out_tok": 13656,
+    "cost": 0.02168298,
+    "latency_s": 194.70867819990963,
+    "failed_attempts": 0,
+    "fallback_msgs": 0,
+    "overrides": 0
+  },
+  "zai.glm-5": {
+    "calls": 22,
+    "in_tok": 42276,
+    "out_tok": 14099,
+    "cost": 0.0873928,
+    "latency_s": 172.38224259985145,
+    "failed_attempts": 0,
+    "fallback_msgs": 0,
+    "overrides": 0
+  },
+  "mistral.mistral-large-3-675b-instruct": {
+    "calls": 23,
+    "in_tok": 47679,
+    "out_tok": 17514,
+    "cost": 0.0501105,
+    "latency_s": 138.25271769985557,
+    "failed_attempts": 1,
+    "fallback_msgs": 0,
+    "overrides": 0
+  },
+  "moonshotai.kimi-k2.5": {
+    "calls": 22,
+    "in_tok": 42827,
+    "out_tok": 12682,
+    "cost": 0.0637422,
+    "latency_s": 158.45032880001236,
+    "failed_attempts": 0,
+    "fallback_msgs": 0,
+    "overrides": 0
+  },
+  "minimax.minimax-m2.5": {
+    "calls": 22,
+    "in_tok": 41576,
+    "out_tok": 32399,
+    "cost": 0.0513516,
+    "latency_s": 435.26571330043953,
+    "failed_attempts": 0,
+    "fallback_msgs": 0,
+    "overrides": 0
+  }
+}

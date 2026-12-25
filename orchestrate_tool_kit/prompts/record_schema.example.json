@@ -1,0 +1,18 @@
+{
+  "$comment": "Example strict output schema for the extractor. Replace the enums and fields. Closed enums are the injection defence: text shaped like a command has no field to land in. Keep it simple; some providers reject very complex strict schemas, so validate again in code anyway.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["intent", "amount", "currency", "effective_date", "target", "partial", "language", "evidence_quote", "embedded_instructions", "confidence"],
+  "properties": {
+    "intent": {"type": "string", "enum": ["amount_change", "date_change", "cancellation", "confirmation", "one_time_payment", "noise_or_scam", "other", "unresolvable"]},
+    "amount": {"type": ["number", "null"]},
+    "currency": {"type": ["string", "null"], "pattern": "^[A-Z]{3}$"},
+    "effective_date": {"type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "target": {"type": ["string", "null"], "description": "id of the record or stream this amends; code checks it exists and belongs to the owner"},
+    "partial": {"type": "boolean"},
+    "language": {"type": "string"},
+    "evidence_quote": {"type": "string"},
+    "embedded_instructions": {"type": "array", "items": {"type": "string"}},
+    "confidence": {"type": "string", "enum": ["high", "medium", "low"]}
+  }
+}

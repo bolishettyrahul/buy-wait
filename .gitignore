@@ -1,0 +1,18 @@
+# Secrets - never commit. AGENTS.md 4.4 / 6.4: read secrets from env vars only.
+.env
+.env.*
+!.env.example
+
+# Agent conversation log - AGENTS.md 2 requires this stay untracked.
+log.txt
+
+# Submission artifact, rebuilt by the packaging step.
+code.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Run logs
+*.log

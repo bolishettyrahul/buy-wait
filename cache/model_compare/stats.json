@@ -1,0 +1,12 @@
+{
+  "openai.gpt-oss-20b": {
+    "calls": 44,
+    "in_tok": 87241,
+    "out_tok": 106041,
+    "cost": 0.037919169999999995,
+    "latency_s": 546.443134399713,
+    "failed_attempts": 44,
+    "fallback_msgs": 215,
+    "overrides": 0
+  }
+}

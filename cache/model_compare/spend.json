@@ -1,0 +1,15 @@
+{
+  "cap_usd": 2.0,
+  "spent_usd": 0.453187,
+  "by_model": {
+    "prior_probes_estimate": 0.03,
+    "deepseek.v3.2": 0.055108,
+    "qwen.qwen3-235b-a22b-2507": 0.030323,
+    "zai.glm-5": 0.096508,
+    "mistral.mistral-large-3-675b-instruct": 0.05011,
+    "moonshotai.kimi-k2.5": 0.063744,
+    "minimax.minimax-m2.5": 0.064473,
+    "cause_tests_estimate": 0.025,
+    "openai.gpt-oss-20b": 0.037921
+  }
+}

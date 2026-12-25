@@ -1,0 +1,12 @@
+{
+  "key": "id",
+  "runs_dir": "runs",
+  "columns": {
+    "decision":      {"type": "category", "order": ["reject", "defer", "approve_with_conditions", "approve"]},
+    "amount":        {"type": "number", "abs_tol": 1.0, "rel_tol": 0.01, "alt_denominator": "requested_amount"},
+    "due_date":      {"type": "date"},
+    "actions":       {"type": "set", "sep": "|"},
+    "schedule":      {"type": "exact"},
+    "explanation":   {"type": "similarity"}
+  }
+}
